@@ -1,0 +1,15 @@
+*.db*
+*.sqlite*
+*.log
+*.lock
+*.env
+.env*
+*.pem
+*.key
+*.pfx
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+backups/
+.venv/
